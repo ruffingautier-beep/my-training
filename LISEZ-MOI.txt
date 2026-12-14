@@ -1,0 +1,9 @@
+MY TRAINING – V1
+
+TEST SUR MAC : ouvrir index.html dans Safari ou Chrome. Les données sont propres au navigateur et à l’adresse de l’application. Le mode PWA hors connexion nécessite une origine HTTPS (ou localhost).
+
+INSTALLATION IPHONE : héberger tous les fichiers ensemble sur un hébergement statique HTTPS (par exemple GitHub Pages, dépôt public gratuit). Ne jamais mettre les exports ou données de santé dans le dépôt. Ouvrir l’URL depuis Safari, partager > Sur l’écran d’accueil > ouvrir comme app web > Ajouter. Charger l’app en ligne une première fois puis tester en mode avion.
+
+DONNÉES : stockage local, pas de compte ni de synchronisation automatique. Depuis Données, exporter la sauvegarde JSON dans iCloud Drive puis importer sur l’autre appareil. L’import remplace les données locales. CSV pour Numbers. Faire des sauvegardes régulières ; les données locales peuvent être effacées par le système. Les chronos se basent sur l’heure mais peuvent être suspendus par iOS, pas d’alerte garantie en arrière-plan.
+
+SANTÉ : schémas indicatifs, non validés médicalement. Le curl excentrique reprend le protocole communiqué (4 × 10, 6 à 8 kg, supination, montée assistée). Respecter les consignes et la fréquence du kinésithérapeute ; tirages et triceps à valider. Arrêter en cas d’irradiation ou de symptômes neurologiques. Les séries sont une base ajustable ; passer un exercice si nécessaire.
